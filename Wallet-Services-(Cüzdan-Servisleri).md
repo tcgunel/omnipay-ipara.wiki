@@ -1,1 +1,0 @@
-Save user cards under Ipara services.
