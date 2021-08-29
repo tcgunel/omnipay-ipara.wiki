@@ -49,7 +49,7 @@ if ($response->isSuccessful()) {
 }
 ```
 
-# Create/Send Link (Link Oluştur/Gönder)
+# List/Inquiry Link (Link Sorgula/Listele)
 
 ```php
 $options = [
