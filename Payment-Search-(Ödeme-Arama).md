@@ -19,7 +19,7 @@ $options = [
 ];
 
 /** @var \Omnipay\Ipara\Message\PaymentSearchResponse $response */
-$response = $gateway->binLookup($options)->send();
+$response = $gateway->paymentSearch($options)->send();
 
 if ($response->isSuccessful()) {
 
