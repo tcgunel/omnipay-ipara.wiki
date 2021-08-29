@@ -17,12 +17,12 @@ $options = [
   'clientIp' => '127.0.0.1', // Required.
 ];
 
-/** @var \Omnipay\Ipara\Message\CardInquiryResponse $response */
-$response = $gateway->listCard($options)->send();
+/** @var \Omnipay\Ipara\Message\DeleteCardResponse $response */
+$response = $gateway->deleteCard($options)->send();
 
 if ($response->isSuccessful()) {
 
-    /** @var \Omnipay\Ipara\Models\CardInquiryResponseModel $data */
+    /** @var \Omnipay\Ipara\Models\DeleteCardResponseModel $data */
     $data = $response->getData();
 
 }else {
