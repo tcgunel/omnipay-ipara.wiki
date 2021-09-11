@@ -2,7 +2,7 @@ Create Ipara Gateway, set your public and private keys.
 
 Build your options, send with the method. getData method will return an object with all possible values.
 
-# Unlike other 3D secure gateways, we do not need to verify 3d secure payment when provider returns to our site. If user successfully completed 3d secure, payment is complete.
+Ipara 3D payment is a 1 step process. No need to verify afterwards.
 
 ```php
 $gateway = \Omnipay\Omnipay::create("Ipara");
